@@ -391,5 +391,72 @@ Gemini :
 </body>
 </html>
 
+# 실습 4 : 3대 AI 종합 비교
+
+2025~2026년에 출시된 AI 모델들을 시간순으로 정리해주세요.
+
+각 모델의 특징과 의의를 설명해주세요.
+
+ChatGPT : 
+
+<img width="826" height="704" alt="image" src="https://github.com/user-attachments/assets/fa80c7df-8891-403a-9ac3-84e16b6c92aa" />
+<img width="813" height="681" alt="image" src="https://github.com/user-attachments/assets/d6eaf34f-583c-4110-b314-1a28742d8109" />
+<img width="845" height="813" alt="image" src="https://github.com/user-attachments/assets/71235afe-54f3-48f4-868c-688f7f565e04" />
+<img width="787" height="823" alt="image" src="https://github.com/user-attachments/assets/a4c2e6d6-9b80-4dd8-a43a-c4ea68c6f53c" />
+<img width="825" height="805" alt="image" src="https://github.com/user-attachments/assets/7d3d86a8-b8ba-4c4d-84c3-f6772b1ca127" />
+<img width="819" height="644" alt="image" src="https://github.com/user-attachments/assets/4ca5d474-c53d-4ce9-9c41-c48ad62ba99e" />
+
+
+Gemini : 
+
+<img width="727" height="705" alt="image" src="https://github.com/user-attachments/assets/cb6f3b0d-67ad-4ad9-afa2-983464556b8b" />
+<img width="814" height="619" alt="image" src="https://github.com/user-attachments/assets/d6c0a3af-520b-4a58-a306-2212574f0198" />
+<img width="882" height="371" alt="image" src="https://github.com/user-attachments/assets/628adac1-a7c7-4e37-8ae6-447788ee4431" />
+
+
+Claude : 
+
+<img width="725" height="765" alt="image" src="https://github.com/user-attachments/assets/3ac7fcc4-8d45-4298-bb37-0a5192e84916" />
+<img width="681" height="644" alt="image" src="https://github.com/user-attachments/assets/892e0e2d-216a-4f78-8de8-c90fc4bf6934" />
+<img width="669" height="583" alt="image" src="https://github.com/user-attachments/assets/23b2eca7-e7d1-4684-88b7-593f5ece7850" />
+<img width="680" height="648" alt="image" src="https://github.com/user-attachments/assets/bcc36c0c-277b-4b3c-8c10-57109e16f17f" />
+<img width="724" height="464" alt="image" src="https://github.com/user-attachments/assets/705628d1-c8bf-43a0-a685-82a358e9be13" />
+
+
+
+
+
+최신 정보 정확성 
+
+
+ChatGPT : 최신 정보 반영이 빠르고, 웹 검색과 결합했을 때 정확도가 매우 높습니다. 특히 시사, 기술, 제품 정보처럼 변화가 잦은 분야에서 강점을 보입니다.
+Gemini : 구글의 검색 인프라와 연계되어 최신 정보 접근성이 뛰어납니다. 실시간성 면에서는 매우 우수하지만, 답변의 일관성이나 깊이는 경우에 따라 차이가 있습니다.
+Claude : 최신 정보 반영 속도는 상대적으로 보수적인 편입니다. 다만 제공하는 정보의 신뢰성과 안정성은 높아, 검증된 내용을 중심으로 답변하는 경향이 있습니다.
+
+정보 풍부함 
+
+
+ChatGPT: 세 모델 중 가장 풍부하고 구조화된 답변을 제공하는 편입니다. 배경 설명, 비교, 맥락까지 함께 제시해 이해를 돕습니다.
+Gemini: 핵심 정보를 빠르게 요약하는 데 강점이 있습니다. 다만 세부 설명이나 맥락은 ChatGPT보다 간결한 편입니다.
+Claude: 깊이 있는 분석과 논리적 전개가 뛰어납니다. 특히 복잡한 개념 설명이나 긴 문서 요약에서 높은 완성도를 보입니다.
+
+출처 제공
+
+ChatGPT: 세 모델 중 가장 체계적으로 출처를 제공하며, 웹 기반 최신 정보와 함께 신뢰할 수 있는 참고 자료를 제시합니다.
+Gemini: 관련 웹페이지나 검색 결과와의 연계가 자연스럽습니다. 다만 출처 표기의 일관성은 상황에 따라 다를 수 있습니다.
+Claude: 전통적으로 명시적 출처 제공은 상대적으로 제한적이지만, 최근에는 점차 개선되고 있습니다. 다만 세 모델 중에서는 출처 활용성이 가장 낮은 편입니다.
+
+
+전반적 만족도 
+
+
+ChatGPT (4.0): 범용성, 정보량, 최신성, 출처 제공의 균형이 가장 뛰어납니다. 일상적인 질문부터 전문적인 조사까지 가장 안정적으로 활용할 수 있습니다.
+Gemini (4.0): 최신 정보 접근성과 구글 생태계 연동이 강점입니다. 빠른 정보 확인이나 검색 보조에 특히 유용합니다.
+Claude (4.5): 코딩, 글쓰기, 문서 분석 등 깊이 있는 작업에서 가장 뛰어난 성능을 보여줍니다. 전문적이고 집중적인 작업에 특히 적합합니다.
+
+
+
+
+
 
 
