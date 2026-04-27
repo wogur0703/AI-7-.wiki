@@ -397,30 +397,396 @@ Gemini :
 
 각 모델의 특징과 의의를 설명해주세요.
 
-ChatGPT : 
+## ChatGPT : 
 
-<img width="826" height="704" alt="image" src="https://github.com/user-attachments/assets/fa80c7df-8891-403a-9ac3-84e16b6c92aa" />
-<img width="813" height="681" alt="image" src="https://github.com/user-attachments/assets/d6eaf34f-583c-4110-b314-1a28742d8109" />
-<img width="845" height="813" alt="image" src="https://github.com/user-attachments/assets/71235afe-54f3-48f4-868c-688f7f565e04" />
-<img width="787" height="823" alt="image" src="https://github.com/user-attachments/assets/a4c2e6d6-9b80-4dd8-a43a-c4ea68c6f53c" />
-<img width="825" height="805" alt="image" src="https://github.com/user-attachments/assets/7d3d86a8-b8ba-4c4d-84c3-f6772b1ca127" />
-<img width="819" height="644" alt="image" src="https://github.com/user-attachments/assets/4ca5d474-c53d-4ce9-9c41-c48ad62ba99e" />
+2025~2026년은 생성형 AI가 “성능 경쟁”에서 “용도별 분화”로 넘어간 시기였습니다.
+단순히 더 똑똑한 모델이 아니라, **추론**, **코딩**, **멀티모달**, **에이전트 작업**, **초장문 컨텍스트**가 각각 핵심 경쟁축이 되었죠. ([[IEEE Spectrum](https://spectrum.ieee.org/state-of-ai-index-2026?utm_source=chatgpt.com)][1])
+
+아래는 2025~2026년의 주요 AI 모델을 시간순으로 정리한 것입니다.
+
+---
+
+# 2025년
+
+## 2025년 2월 — Claude 3.7 Sonnet
+
+* Anthropic의 첫 본격적 “하이브리드 추론” 모델 중 하나.
+* 일반 대화와 깊은 사고를 하나의 모델에서 처리하도록 설계됐습니다.
+* 특히 **코딩**, **문서 분석**, **안전성**에서 강점을 보였습니다.
+
+**의의**
+
+* “빠른 응답”과 “깊은 사고”를 별도 모델로 나누던 흐름을 바꿨습니다.
+* 이후 업계 전반의 추론 모델 설계에 큰 영향을 줬습니다. ([[위키백과](https://en.wikipedia.org/wiki/List_of_large_language_models?utm_source=chatgpt.com)][2])
+
+---
+
+## 2025년 2월 — GPT-4.5
+
+* OpenAI의 마지막 대형 비추론 중심 플래그십.
+* 창의적 글쓰기, 대화 자연스러움, 직관적 상호작용이 크게 향상됐습니다.
+* “생각을 길게 하기”보다는 **언어 감각과 표현력**에 초점.
+
+**의의**
+
+* GPT-4 계열의 정점.
+* 이후 GPT-5 세대로 넘어가기 전, “인간다운 대화”의 기준을 끌어올렸습니다. ([[위키백과](https://en.wikipedia.org/wiki/GPT-4.5?utm_source=chatgpt.com)][3])
+
+---
+
+## 2025년 3월 — Gemini 2.5 Pro
+
+* Google의 강력한 추론·멀티모달 모델.
+* 긴 문맥 처리와 도구 활용 능력이 뛰어났습니다.
+* 수학, 코드, 연구 작업에서 높은 평가를 받았습니다.
+
+**의의**
+
+* Google이 OpenAI와 Anthropic에 정면으로 맞선 전환점.
+* **1M 토큰급 컨텍스트 경쟁**을 본격화했습니다. ([[위키백과](https://en.wikipedia.org/wiki/List_of_large_language_models?utm_source=chatgpt.com)][2])
+
+---
+
+## 2025년 초 — DeepSeek R1
+
+* 저비용 고성능 추론 모델.
+* 특히 수학·논리·코딩에서 놀라운 효율을 보여줬습니다.
+
+**의의**
+
+* “최고 성능 = 최고 비용”이라는 공식을 흔들었습니다.
+* 오픈 모델 생태계에 큰 충격을 줬습니다. ([[AP News](https://apnews.com/article/d2ed33f2521917193616e061674d5f92?utm_source=chatgpt.com)][4])
+
+---
+
+## 2025년 7월 — Grok 4
+
+* xAI의 본격적인 플래그십 모델.
+* 실시간 정보 접근과 추론을 결합하는 방향을 강화했습니다.
+
+**의의**
+
+* 소셜·실시간 데이터 통합형 AI의 가능성을 보여줬습니다. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2025년 8월 — GPT-5
+
+* OpenAI의 차세대 핵심 모델.
+* 추론, 코딩, 도구 사용, 멀티모달 통합이 대폭 향상됐습니다.
+* “채팅 모델”에서 “작업 수행 모델”로 진화.
+
+**의의**
+
+* AI를 단순 답변기가 아니라 **실행 가능한 지식 엔진**으로 바꾼 분기점입니다. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2025년 8월 — Claude 4.1
+
+* 장문 분석과 안전성이 더욱 강화된 버전.
+* 엔터프라이즈 활용도가 크게 높아졌습니다.
+
+**의의**
+
+* 기업용 AI 시장에서 Anthropic의 입지를 굳혔습니다. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2025년 9월 — Claude Sonnet 4.5
+
+* 빠른 속도와 높은 품질의 균형.
+* 개발자와 실무자에게 특히 인기.
+
+**의의**
+
+* “가성비 최고의 업무용 AI”라는 평가를 받았습니다. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2025년 11월 — GPT-5.1
+
+* GPT-5의 안정화 및 성능 개선판.
+* 정확도, 신뢰성, 툴 활용이 향상.
+
+**의의**
+
+* GPT-5를 실전 배포용으로 완성시킨 버전. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2025년 11월 — Gemini 3 Pro
+
+* Google의 차세대 플래그십.
+* 멀티모달과 초장문 처리에서 큰 도약.
+
+**의의**
+
+* Google이 컨텍스트 길이와 통합 생태계에서 선도권을 강화했습니다. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2025년 11월 — Grok 4.1
+
+* Grok 4의 개선판.
+* 추론과 응답 안정성이 향상되었습니다.
+
+**의의**
+
+* xAI가 “재미있는 AI”에서 “실용적 AI”로 이동했음을 보여줬습니다. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2025년 11월 — Claude Opus 4.5
+
+* 최고 수준의 추론과 코딩 성능.
+* 복잡한 분석 작업에 특화.
+
+**의의**
+
+* OpenAI와 Google에 맞서는 Anthropic의 최고급 모델. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+# 2026년
+
+## 2026년 2월 — Claude Opus 4.6
+
+* 추론·코딩·신뢰성 모두 향상.
+* 장기 작업과 복잡한 워크플로우에 강함.
+
+**의의**
+
+* 고급 전문 작업용 AI의 대표주자. ([[LLM Stats](https://llm-stats.com/?utm_source=chatgpt.com)][6])
+
+---
+
+## 2026년 2월 — Gemini 3.1 Pro
+
+* 1M 토큰 컨텍스트와 강력한 멀티모달 성능.
+* 연구, 데이터 분석, 장문 문서 작업에 탁월.
+
+**의의**
+
+* 초장문 이해 경쟁에서 사실상 기준점이 되었습니다. ([[LLM Stats](https://llm-stats.com/?utm_source=chatgpt.com)][6])
+
+---
+
+## 2026년 초 — GPT-5.2
+
+* GPT-5의 성능·안정성 업그레이드.
+* 에이전트 작업과 도구 활용 능력이 강화.
+
+**의의**
+
+* “AI 에이전트” 시대를 본격화했습니다. ([[Exploding Topics](https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com)][5])
+
+---
+
+## 2026년 4월 — GPT-5.5
+
+* 코딩, 장기 계획, 도구 사용이 크게 향상.
+* 복잡한 다단계 업무 수행 능력이 강화됨.
+
+**의의**
+
+* 단순 응답형 AI에서 **자율 작업형 AI**로 넘어가는 중요한 단계입니다. ([[위키백과](https://en.wikipedia.org/wiki/GPT-5.5?utm_source=chatgpt.com)][7])
+
+---
+
+## 2026년 4월 — DeepSeek-V4
+
+* 1M 토큰 컨텍스트 지원.
+* Huawei 칩 최적화.
+* 개방형 모델 중 최고 수준의 경쟁력.
+
+**의의**
+
+* 중국의 AI 자립과 오픈 모델 경쟁력을 상징합니다. ([[Reuters](https://www.reuters.com/world/china/deepseek-v4-chinese-ai-model-adapted-huawei-chips-2026-04-24/?utm_source=chatgpt.com)][8])
+
+---
+
+# 핵심 흐름 요약
+
+### 1. 추론 중심으로 이동
+
+* GPT-4.5 시대의 “잘 말하는 AI”에서
+* GPT-5.5 시대의 “잘 생각하고 실행하는 AI”로 이동했습니다.
+
+### 2. 멀티모달이 기본 기능이 됨
+
+* 텍스트만 잘하는 시대는 끝났습니다.
+* 이미지, 음성, 영상 이해가 기본이 되었습니다.
+
+### 3. 컨텍스트 경쟁
+
+* 128K → 1M 토큰으로 확대.
+* 긴 문서, 코드베이스, 연구자료를 한 번에 다루는 시대가 열렸습니다.
+
+### 4. 에이전트화
+
+* 단순 질문응답에서
+* 계획, 실행, 검증까지 수행하는 방향으로 발전했습니다. ([[arXiv](https://arxiv.org/abs/2507.15855?utm_source=chatgpt.com)][9])
+
+---
+
+# 한 줄로 정리하면
+
+* **2025년**: “누가 가장 똑똑한가?”
+* **2026년**: “누가 가장 유능하게 일을 처리하는가?”
+
+즉, AI는 이제 답변 기계가 아니라 **디지털 동료**가 되고 있습니다.
+
+[1]: https://spectrum.ieee.org/state-of-ai-index-2026?utm_source=chatgpt.com "Stanford's AI Index for 2026 Shows the State of AI"
+[2]: https://en.wikipedia.org/wiki/List_of_large_language_models?utm_source=chatgpt.com "List of large language models"
+[3]: https://en.wikipedia.org/wiki/GPT-4.5?utm_source=chatgpt.com "GPT-4.5"
+[4]: https://apnews.com/article/d2ed33f2521917193616e061674d5f92?utm_source=chatgpt.com "China's DeepSeek rolls out a long-anticipated update of its AI model"
+[5]: https://explodingtopics.com/blog/list-of-llms?utm_source=chatgpt.com "Top 50+ Large Language Models (LLMs) in 2026"
+[6]: https://llm-stats.com/?utm_source=chatgpt.com "AI Leaderboard 2026 - Compare Top AI Models & Rankings"
+[7]: https://en.wikipedia.org/wiki/GPT-5.5?utm_source=chatgpt.com "GPT-5.5"
+[8]: https://www.reuters.com/world/china/deepseek-v4-chinese-ai-model-adapted-huawei-chips-2026-04-24/?utm_source=chatgpt.com "DeepSeek-V4, the Chinese AI model adapted for Huawei chips"
+[9]: https://arxiv.org/abs/2507.15855?utm_source=chatgpt.com "Winning Gold at IMO 2025 with a Model-Agnostic Verification-and-Refinement Pipeline"
 
 
-Gemini : 
+## Gemini : 
 
-<img width="727" height="705" alt="image" src="https://github.com/user-attachments/assets/cb6f3b0d-67ad-4ad9-afa2-983464556b8b" />
-<img width="814" height="619" alt="image" src="https://github.com/user-attachments/assets/d6c0a3af-520b-4a58-a306-2212574f0198" />
-<img width="882" height="371" alt="image" src="https://github.com/user-attachments/assets/628adac1-a7c7-4e37-8ae6-447788ee4431" />
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><div _ngcontent-ng-c2206403853="" inline-copy-host="" class="markdown markdown-main-panel stronger enable-updated-hr-color" id="model-response-message-contentr_f8432e5c3be7b0b6" aria-live="polite" aria-busy="false" dir="ltr" style="--animation-duration: 400ms; --fade-animation-function: ease-out; animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">2025년부터 2026년 현재(4월)까지 AI 기술은 '단순 생성'을 넘어 <b data-path-to-node="0" data-index-in-node="42" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">'추론(Reasoning)'과 '에이전트(Agentic)'</b> 능력이 폭발적으로 성장한 시기입니다. 주요 모델들을 출시 순서대로 정리해 드립니다.</p><hr data-path-to-node="1" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); inset: auto; clear: none; clip: auto; color: rgb(128, 128, 128); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(128, 128, 128) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><h2 data-path-to-node="2" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important;">📅 2025년: '추론 모델'의 대중화와 모델 다각화</h2><p data-path-to-node="3" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">2025년은 AI가 스스로 생각하는 과정을 거치는 'Chain-of-Thought' 기술이 모든 주요 기업의 표준이 된 해입니다.</p>
+시기 | 모델명 | 주요 특징 및 의의
+-- | -- | --
+1월 | DeepSeek-R1 | 오픈 소스의 역습. 저비용 학습으로도 OpenAI의 추론 능력에 필적하며, 오픈 소스 모델이 유료 모델을 압도할 수 있음을 증명했습니다.
+2월 | GPT-4.5 / Claude 3.7 | 성능의 완성. 기존 모델의 고질적인 할루시네이션(환각)을 대폭 줄이고, 멀티모달(이미지/음성 인식) 안정성을 극대화했습니다.
+3월 | Gemini 2.5 | 초거대 컨텍스트. 100만~200만 토큰의 문맥을 한 번에 처리하며, 수천 페이지의 문서나 긴 영상을 완벽하게 분석하는 능력을 선보였습니다.
+4월 | Llama 4 (Meta) | 오픈 소스의 정점. 수조 개의 파라미터를 가진 MoE(Mixture-of-Experts) 구조로, 기업들이 자체 서버에서 고성능 AI를 구축하는 표준이 되었습니다.
+8월 | GPT-5 (OpenAI) | 지능의 비약적 도약. 단순한 챗봇을 넘어 복잡한 논리 문제를 스스로 분해하고 해결하는 '범용 추론 엔진'으로서의 면모를 보였습니다.
+11월 | Gemini 3 Pro | Google 생태계 통합. 실시간 영상 분석과 음성 대화가 지연 시간 없이 이루어지며 '개인 비서'로서의 완성도를 높였습니다.
+
+<hr data-path-to-node="5" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); inset: auto; clear: none; clip: auto; color: rgb(128, 128, 128); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(128, 128, 128) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><h2 data-path-to-node="6" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important;">📅 2026년: 'AI 에이전트'와 '물물지능(Physical AI)'의 시대</h2><p data-path-to-node="7" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">2026년 현재, AI는 화면 속 텍스트를 넘어 사용자의 컴퓨터를 직접 제어하거나 물리적인 로봇과 결합하는 방향으로 진화하고 있습니다.</p><h3 data-path-to-node="8" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important;">1분기 (1월~3월): 자율성 강화</h3><ul data-path-to-node="9" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 32px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="9,0,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="9,0,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">Kimi K2.5 (1월):</b> 중국 AI의 저력을 보여준 모델로, 매우 긴 텍스트 처리와 수학적 추론에서 세계 최상위권 성능을 기록했습니다.</p></li><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="9,1,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="9,1,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">GPT-5.4 Pro / Codex (2~3월):</b> 코딩 에이전트 기능이 극대화되었습니다. 개발자의 지시 한 마디에 전체 프로젝트 구조를 설계하고 수천 줄의 코드를 한 번에 작성합니다.</p></li><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="9,2,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="9,2,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">Grok-4.20 (3월):</b> xAI에서 출시. 실시간 X(트위터) 데이터 활용 능력이 극대화되었으며, 논리적 추론 점수에서 경쟁 모델들을 추월하며 화제가 되었습니다.</p></li></ul><h3 data-path-to-node="10" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important;">2분기 (4월 현재): 고도화된 추론과 멀티모달</h3><ul data-path-to-node="11" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 32px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="11,0,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="11,0,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">Claude Opus 4.7 (4월 15일):</b> Anthropic의 최신 플래그십. '확장된 사고(Extended Thinking)' 모드를 통해 난해한 법률, 의학, 공학 문제를 전문가 수준으로 분석합니다.</p></li><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="11,1,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="11,1,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">GPT-5.5 (4월 말 출시 예정):</b> 최근 벤치마크에서 IQ 145 수준의 패턴 인식 능력을 보였다는 보고가 있으며, 시각 지능(Vision)과 논리 지능이 완전히 통합된 형태입니다.</p></li><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="11,2,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="11,2,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">Qwen 3.6 / DeepSeek-V4 (4월):</b> 효율성을 극대화한 모델들로, 적은 비용으로도 최상위권 모델의 성능을 내며 AI의 민주화를 가속화하고 있습니다.</p></li></ul><hr data-path-to-node="12" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); inset: auto; clear: none; clip: auto; color: rgb(128, 128, 128); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(128, 128, 128) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><h2 data-path-to-node="13" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important;">💡 주요 트렌드 요약</h2><ol start="1" data-path-to-node="14" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 32px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="14,0,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="14,0,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">추론 중심(Reasoning-First):</b> 단순히 다음 단어를 예측하는 게 아니라, 답변하기 전 내부적으로 계획을 세우고 검증하는 '생각하는 AI'가 주류가 되었습니다.</p></li><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="14,1,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="14,1,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">에이전트 능력:</b> AI가 브라우저를 열고, 파일을 수정하고, 메일을 보내는 등 <b data-path-to-node="14,1,0" data-index-in-node="43" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">실제 업무를 수행</b>하는 기능이 핵심 사양으로 자리 잡았습니다.</p></li><li style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: list-item; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px 0px 0px 6px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><p data-path-to-node="14,2,0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;"><b data-path-to-node="14,2,0" data-index-in-node="0" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">오픈 소스의 약진:</b> Meta(Llama), DeepSeek, Mistral 등이 유료 폐쇄형 모델과의 격차를 거의 없앴거나 특정 분야에서는 앞서고 있습니다.</p></li></ol><p data-path-to-node="15" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">지금의 AI는 단순히 "무엇을 아는가"를 넘어 **"어떻게 문제를 해결하는가"**에 집중하며 진화하고 있습니다.</p><p data-path-to-node="16" style="animation: auto ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(31, 31, 31); inset: auto; clear: none; clip: auto; color: rgb(31, 31, 31); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 10px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(31, 31, 31) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important;">어떤 특정 모델이나 분야(예: 코딩, 영상 생성, 논리 추론 등)에 대해 더 자세히 알고 싶으신가요?</p></div></body></html><!--EndFragment-->
+</body>
+</html>
 
 
-Claude : 
+## Claude : 
 
-<img width="725" height="765" alt="image" src="https://github.com/user-attachments/assets/3ac7fcc4-8d45-4298-bb37-0a5192e84916" />
-<img width="681" height="644" alt="image" src="https://github.com/user-attachments/assets/892e0e2d-216a-4f78-8de8-c90fc4bf6934" />
-<img width="669" height="583" alt="image" src="https://github.com/user-attachments/assets/23b2eca7-e7d1-4684-88b7-593f5ece7850" />
-<img width="680" height="648" alt="image" src="https://github.com/user-attachments/assets/bcc36c0c-277b-4b3c-8c10-57109e16f17f" />
-<img width="724" height="464" alt="image" src="https://github.com/user-attachments/assets/705628d1-c8bf-43a0-a685-82a358e9be13" />
+알겠습니다! 그냥 표준 분량으로 바로 작성해 드릴게요.
+
+---
+
+# 2025~2026년 주요 AI 모델 출시 동향 분석
+
+## 1. 개요
+
+2025년과 2026년은 인공지능(AI) 모델 개발의 역사에서 전례 없는 가속이 이루어진 시기로 평가된다. OpenAI, Anthropic, Google, Meta, DeepSeek, xAI 등 주요 AI 연구기관들이 불과 16개월 사이에 30개 이상의 프론티어 모델을 출시하며 경쟁이 극도로 심화되었다. 이 기간 동안 AI 기술의 핵심 패러다임은 단순 텍스트 생성에서 고도의 추론(Reasoning), 자율 에이전트(Agent), 멀티모달(Multimodal) 처리로 급속히 이동하였다.
+
+---
+
+## 2. 시기별 주요 모델 출시 현황
+
+### 2.1 2025년 상반기 (1월~6월)
+
+**DeepSeek R1 (2025년 1월, DeepSeek)**
+DeepSeek R1은 이 시기 가장 파괴적인 출시로 평가된다. 중국 스타트업 DeepSeek이 약 560만 달러(엔비디아 H800 GPU 사용 제한 환경)라는 극소 비용으로 훈련한 오픈소스 추론 모델로, AIME 2024에서 79.8%, MATH-500에서 97.3%를 기록해 OpenAI의 o1에 필적하는 성능을 달성하였다. 순수 강화학습만으로 추론 능력이 자연 발현되는 방식이 혁신적이었으며, 출시 직후인 1월 27일('DeepSeek 먼데이') 엔비디아 시가총액이 하루 만에 5,890억 달러 증발하는 사태가 벌어졌다. Marc Andreessen은 이를 "AI의 스푸트니크 모멘트"라고 명명하였다.
+
+**OpenAI o3-mini (2025년 1월, OpenAI)**
+o1에 준하는 추론 성능을 제공하면서도 속도와 비용 효율성을 대폭 개선한 소형 추론 모델이다. 수학 및 코딩 특화 태스크에서 강점을 보이며 개발자 생태계에 빠르게 채택되었다.
+
+**OpenAI Operator (2025년 1월, OpenAI)**
+컴퓨터 화면을 직접 보고 클릭과 입력을 수행하는 CUA(Computer-Using Agent) 모델. 여행 예약, 폼 입력 등 반복 업무 자동화를 실현하였으며, 이후 2025년 8월 ChatGPT Agent에 통합되었다.
+
+**Claude 3.7 Sonnet (2025년 2월, Anthropic)**
+사용자가 AI의 추론 과정을 직접 확인할 수 있는 '확장 사고(Extended Thinking)' 기능을 최초로 도입한 모델이다. 코딩과 복잡한 분석 작업에서 이전 세대 대비 현저한 성능 향상을 보였다.
+
+**Gemini 2.5 Pro (2025년 3월, Google)**
+텍스트·이미지·오디오·비디오·PDF를 동시에 처리하는 멀티모달 능력과 100만 토큰 컨텍스트 창을 지원하며, 출시 직후 LM Arena 랭킹 1위를 달성하였다. Deep Think 추론 모드를 탑재해 복잡한 다단계 문제 해결 능력을 크게 끌어올렸다.
+
+**OpenAI o3 & o4-mini (2025년 4월, OpenAI)**
+o3는 ARC-AGI 벤치마크에서 87.5%라는 역대 최고 점수를 기록하였다. o4-mini는 빠른 에이전트 도구 사용에 최적화된 소형 추론 모델로, 비용 효율적 배포에 강점을 가진다.
+
+**Meta Llama 4 - Scout & Maverick (2025년 4월, Meta)**
+Scout는 효율성, Maverick은 고성능 멀티모달 추론에 각각 특화된 오픈 웨이트 모델이다. 에이전트 워크플로, 웹 검색, 코드 실행 능력을 탑재하며 오픈소스 AI 생태계 경쟁을 한층 심화시켰다.
+
+**Claude Opus 4 & Sonnet 4 (2025년 5월, Anthropic)**
+Claude 4세대의 핵심 출시로, Opus 4는 최고 수준의 추론과 코딩, Sonnet 4는 성능·효율의 균형을 각각 목표로 설계되었다. 장시간 자율 태스크 수행 능력이 대폭 향상되어 법률·의료 등 규제 산업 전반에서 채택이 확대되었다.
+
+**Gemini 2.5 Flash (2025년 5월, Google)**
+비용 대비 성능이 뛰어난 실용형 모델로, Google AI Studio에서 무료로 제공되어 개발자 생태계 저변 확대에 기여하였다.
+
+---
+
+### 2.2 2025년 하반기 (7월~12월)
+
+**ChatGPT Agent (2025년 7월, OpenAI)**
+Operator를 흡수·통합한 범용 자율 에이전트. 웹 브라우징, 터미널 명령 실행, Gmail·GitHub 연동, 멀티스텝 태스크를 단일 시스템으로 처리한다. AI 에이전트가 실제 업무 환경에 본격 진입한 분기점으로 평가된다.
+
+**Grok 4 (2025년 7월, xAI)**
+ARC-AGI v2에서 15.9% SOTA, Humanity's Last Exam에서 25.4%를 달성하며 xAI의 기술력을 입증하였다.
+
+**GPT-5 (2025년 8월, OpenAI)**
+GPT-4 라인을 완전히 대체하는 차세대 플래그십 모델. 텍스트·이미지·오디오를 통합 처리하며, 복잡한 태스크에서 심층 추론과 빠른 응답을 자동으로 전환하는 적응형 추론(Adaptive Reasoning)을 탑재하였다. 2025년의 최대 상업적 출시로 기록된다.
+
+**GPT-OSS (2025년 8월, OpenAI)**
+OpenAI가 GPT-2 이후 6년 만에 Apache 2.0 라이선스로 공개한 오픈 웨이트 모델. DeepSeek·Llama를 중심으로 한 오픈소스 진영의 급성장에 대응하기 위한 전략적 결정으로 해석된다.
+
+**Gemini 3 Pro (2025년 11월, Google)**
+LM Arena에서 역대 최초로 1500 Elo를 돌파한 모델이다. Deep Think 추론 모드를 기본 내장하고 텍스트·이미지·영상·오디오를 전방위적으로 지원하며, 사용자 선호도 기준 최고 모델로 자리매김하였다.
+
+**Claude Opus 4.5 (2025년 12월, Anthropic)**
+BigLaw Bench 법률 추론 벤치마크에서 90.2%를 달성하고, 14.5시간 연속 자율 태스크 수행이 가능한 에이전트 성능을 유지하면서도 가격을 대폭 인하하였다.
+
+**GPT-5.2 (2025년 12월, OpenAI)**
+수학 올림피아드에서 만점을 달성하며 AI의 수학적 추론 능력이 인간 최상위 수준을 넘어섰음을 다시 한번 입증하였다.
+
+---
+
+### 2.3 2026년 상반기 (1월~4월)
+
+**Claude Sonnet 5 'Fennec' (2026년 2월, Anthropic)**
+실제 소프트웨어 엔지니어링 태스크를 평가하는 SWE-Bench Verified에서 82.1%를 기록, 역사상 처음으로 80% 장벽을 돌파하였다. Agent Teams 기능을 탑재해 다중 에이전트 협업 워크플로를 지원한다.
+
+**Claude Opus 4.6 (2026년 2월, Anthropic)**
+100만 토큰 컨텍스트 창 베타를 지원하며 SWE-Bench Verified에서 87.6%를 달성, 코딩 부문 1위를 기록하였다.
+
+**Gemini 3.1 Pro (2026년 2월, Google)**
+이전 세대 대비 복잡한 멀티스텝 추론 능력이 2배 향상되었으며, 텍스트·이미지·오디오·비디오·PDF 전방위 처리를 지원한다.
+
+**DeepSeek V4 'Engram' (2026년 2월, DeepSeek)**
+메모리와 추론을 분리하는 Engram 아키텍처와 DeepSeek Sparse Attention(DSA)을 도입해, 100만 토큰 이상 처리 비용을 기존 대비 50% 절감하였다. MoE 700B 이상 규모의 오픈소스 공개 예정이다.
+
+**GPT-5.4 Pro (2026년 3월, OpenAI)**
+GPT-5.3-Codex의 업계 선도적 코딩 능력과 추론·에이전트 기능을 통합한 최신 플래그십. GPQA Diamond(대학원 수준 과학 추론)에서 94.4%를 기록하며 현재 해당 벤치마크 1위를 유지하고 있다. GPT-5.1 라인을 완전히 대체하였다.
+
+**Claude Opus 4.6 & Sonnet 4.6 (2026년 4월, Anthropic)**
+100만 토큰 컨텍스트 창을 정식 출시하고, Sonnet 4.6을 Claude의 기본 모델로 채택하였다. 지식 작업 에이전트 서비스인 Cowork와 통합되어 문서·스프레드시트·프레젠테이션 전반에 걸친 자율 작업이 가능해졌다.
+
+---
+
+## 3. 핵심 트렌드 분석
+
+**추론 능력의 범용화**
+2025년 초 OpenAI o-시리즈와 DeepSeek R1을 기점으로, 고도의 추론 기능은 소수 모델의 전유물에서 벗어나 업계 표준으로 자리잡았다. 모델이 문제를 '생각하는 과정'을 거쳐 응답하는 방식이 일반화되었다.
+
+**에이전트의 기본값화**
+AI 모델은 단순 응답 생성을 넘어 웹 검색, 코드 실행, 파일 관리, 외부 서비스 연동 등 실제 업무를 자율적으로 수행하는 에이전트로 진화하였다. 이는 AI 활용 방식 전반을 근본적으로 바꾸고 있다.
+
+**오픈소스와 클로즈드 모델 간 격차 축소**
+Chatbot Arena 기준 오픈·클로즈드 모델 간 성능 격차는 2024년 1월 8.04%에서 2025년 2월 1.70%로 크게 좁혀졌다. DeepSeek·Llama·Qwen 등 오픈 웨이트 진영의 급성장이 산업 전반의 AI 접근성을 높이는 데 기여하고 있다.
+
+**출시 주기의 급격한 단축**
+OpenAI는 15개월 사이에 7개의 프론티어 추론 모델을 출시하였다. 과거 수년 주기였던 세대 교체가 이제 수개월 단위로 이루어지며, 기업과 연구자 모두에게 빠른 적응이 요구되고 있다.
+
+**비용 경쟁의 심화**
+DeepSeek의 저비용 훈련 성공 이후, 고성능 모델의 API 단가 인하 경쟁이 전면화되었다. 동일 성능 대비 비용이 지속적으로 하락하며 AI의 경제적 접근성이 크게 향상되고 있다.
+
+---
+
+## 4. 결론
+
+2025~2026년은 AI가 '실험실의 기술'에서 '실무의 인프라'로 전환되는 분기점이었다. 추론 모델의 보편화, 에이전트 생태계의 성숙, 오픈소스 진영의 약진은 산업 구조와 업무 방식을 근본적으로 재편하고 있다. 향후 AI 경쟁은 단순한 벤치마크 성능을 넘어 신뢰성, 비용 효율, 실제 업무 통합 능력을 중심으로 전개될 것으로 전망된다.
+
+---
+
+*본 보고서는 AI Flash Report, AI Timeline, OpenAI 공식 릴리즈 노트 등 공개 자료를 바탕으로 작성되었습니다. (2026년 4월 기준)*
 
 
 
@@ -444,14 +810,170 @@ Claude :
 
 
 
-![alt](url)
-<img width="750" height="626" alt="7주차-1" src="https://github.com/user-attachments/assets/6b0cb035-1361-4e12-9a72-e53904d441cd" />
-<img width="746" height="686" alt="7주차-2" src="https://github.com/user-attachments/assets/fcf99757-6ada-4924-83b1-012b62dcd1f3" />
-<img width="727" height="683" alt="7주차-3" src="https://github.com/user-attachments/assets/e8131b21-1588-4757-b0d3-ddd34595b161" />
-<img width="761" height="718" alt="7주차-4" src="https://github.com/user-attachments/assets/f683e569-367c-447d-9742-151820bf5047" />
-<img width="782" height="402" alt="7주차-5" src="https://github.com/user-attachments/assets/121ebda5-1a09-444d-a7a0-e8bbaefe99db" />
-<img width="759" height="602" alt="7주차6" src="https://github.com/user-attachments/assets/2fd668e5-9840-4125-b7e4-864dbbcc9bd0" />
-<img width="735" height="617" alt="7주차7" src="https://github.com/user-attachments/assets/1ce5f04b-b67f-4c6c-8488-0c528a6ba7d7" />
-<img width="700" height="211" alt="7주차8" src="https://github.com/user-attachments/assets/314806b9-cfa1-435a-b664-08a747645c28" />
+# AI 활용 시험 예상문제 세트
+
+## Ⅰ. 객관식 (각 2점)
+
+### 1. 다음 중 프롬프트 엔지니어링의 핵심 요소로 가장 적절하지 않은 것은?
+
+1. 목적 명확화
+2. 구체적 지시
+3. 맥락 제공
+4. 무작위성 극대화
+
+---
+
+### 2. 다음 중 생성형 AI의 특징으로 옳은 것은?
+
+1. 항상 100% 정확한 정보를 제공한다.
+2. 새로운 콘텐츠를 생성할 수 있다.
+3. 인터넷 없이도 항상 최신 정보를 제공한다.
+4. 모든 분야에서 전문가를 완전히 대체한다.
+
+---
+
+### 3. 다음 중 LLM(Large Language Model)에 대한 설명으로 가장 적절한 것은?
+
+1. 이미지 편집 전용 AI 모델이다.
+2. 대규모 언어 데이터를 학습한 언어 모델이다.
+3. 음성 인식만 수행하는 모델이다.
+4. 프로그래밍 언어만 처리할 수 있다.
+
+---
+
+### 4. 다음 중 프롬프트 작성 시 효과를 높이는 방법으로 가장 적절한 것은?
+
+1. 요구사항을 최대한 모호하게 작성한다.
+2. 원하는 출력 형식을 명시한다.
+3. 배경 설명은 생략한다.
+4. 질문을 한 단어로만 작성한다.
+
+---
+
+### 5. 다음 중 ChatGPT와 Gemini의 차이점에 대한 설명으로 옳은 것은?
+
+1. 둘 다 텍스트 생성만 가능하다.
+2. 둘 다 생성형 AI 서비스이다.
+3. Gemini는 AI가 아니다.
+4. ChatGPT는 검색 기능이 전혀 없다.
+
+---
+
+### 6. 다음 중 AI 윤리와 가장 관련이 깊은 것은?
+
+1. 데이터 편향
+2. 화면 밝기
+3. 인터넷 속도
+4. 저장 용량
+
+---
+
+### 7. 다음 중 프롬프트의 5대 원칙에 해당하지 않는 것은?
+
+1. 역할 부여
+2. 목적 명확화
+3. 맥락 제공
+4. 암호화 설정
+
+---
+
+### 8. 다음 중 생성형 AI 활용 사례로 가장 적절한 것은?
+
+1. 보고서 초안 작성
+2. 하드웨어 조립
+3. 전원 공급 장치 교체
+4. 물리적 배송 수행
+
+---
+
+## Ⅱ. 단답형 (각 3점)
+
+### 1. 프롬프트 작성의 5대 원칙을 모두 쓰시오.
+
+---
+
+### 2. 텍스트 생성에 특화된 대표적인 생성형 AI 도구 3가지를 쓰시오.
+
+---
+
+### 3. 이미지 생성에 활용되는 대표적인 AI 도구 2가지를 쓰시오.
+
+---
+
+### 4. LLM의 영문 풀네임을 쓰시오.
+
+---
+
+### 5. 프롬프트에서 원하는 결과물의 형식을 지정하는 요소를 무엇이라 하는가?
+
+---
+
+## Ⅲ. 서술형 (각 10점)
+
+### 1. 상황에 적절한 AI 도구 추천
+
+다음 상황에 가장 적합한 AI 도구를 선택하고, 그 이유를 구체적으로 설명하시오.
+
+**상황:**
+한 대학생이 발표 자료를 준비하고 있다. 발표 주제에 대한 자료 조사, 발표 대본 작성, 그리고 시각적인 이미지 제작이 모두 필요하다.
+
+* 어떤 AI 도구를 활용할 것인가?
+* 각 도구를 선택한 이유는 무엇인가?
+* 기대되는 효과는 무엇인가?
+
+---
+
+### 2. 프롬프트 개선 문제
+
+다음의 모호한 프롬프트를 프롬프트 작성의 5대 원칙에 따라 개선하시오.
+
+**기존 프롬프트:**
+"환경 문제에 대해 알려줘."
+
+다음 요소를 반드시 포함하여 작성하시오.
+
+* 역할(Role)
+* 목적(Objective)
+* 맥락(Context)
+* 구체적 지시(Instruction)
+* 출력 형식(Output Format)
+
+---
+
+### 3. 생성형 AI의 장점과 한계를 설명하시오.
+
+* 생성형 AI의 주요 장점 3가지
+* 생성형 AI 활용 시 주의해야 할 한계 3가지
+* 실제 활용 시 유의사항
+
+---
+
+## Ⅳ. 정답 및 채점 포인트
+
+### 객관식 정답
+
+1. ④
+2. ②
+3. ②
+4. ②
+5. ②
+6. ①
+7. ④
+8. ①
+
+### 단답형 예시 답안
+
+1. 역할 부여, 목적 명확화, 맥락 제공, 구체적 지시, 출력 형식 지정
+2. ChatGPT, Gemini, Claude
+3. Midjourney, DALL·E
+4. Large Language Model
+5. 출력 형식(Output Format)
+
+### 서술형 채점 기준
+
+* 핵심 개념 이해도
+* 논리적 설명력
+* 적절한 예시 제시
+* 프롬프트 5대 원칙의 정확한 적용
 
 
