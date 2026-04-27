@@ -440,18 +440,18 @@ Claude :
 
 # 6주차 과제 중간고사 문제 만들기
 
-<img width="740" height="645" alt="image" src="https://github.com/user-attachments/assets/e34355d0-564d-441e-a316-fb0d03bc208b" />
-<img width="659" height="641" alt="image" src="https://github.com/user-attachments/assets/93c7f0de-1dc6-4517-9380-5844f86bd199" />
-<img width="659" height="629" alt="image" src="https://github.com/user-attachments/assets/38766702-7139-4be4-8b7c-530c2215fb66" />
-<img width="663" height="665" alt="image" src="https://github.com/user-attachments/assets/0adcc723-8f40-4d5c-ba26-8f356e109ffd" />
-<img width="680" height="683" alt="image" src="https://github.com/user-attachments/assets/208c065a-e1d1-4ef7-9748-02ec938ec7c9" />
-<img width="563" height="515" alt="image" src="https://github.com/user-attachments/assets/616c46b4-d0bd-4ac7-8fb8-4da5dabae405" />
-<img width="586" height="347" alt="image" src="https://github.com/user-attachments/assets/6427d513-b38e-46c5-8f19-20c527654b01" />
 
 
 
 
-
-
+![alt](url)
+<img width="750" height="626" alt="7주차-1" src="https://github.com/user-attachments/assets/6b0cb035-1361-4e12-9a72-e53904d441cd" />
+<img width="746" height="686" alt="7주차-2" src="https://github.com/user-attachments/assets/fcf99757-6ada-4924-83b1-012b62dcd1f3" />
+<img width="727" height="683" alt="7주차-3" src="https://github.com/user-attachments/assets/e8131b21-1588-4757-b0d3-ddd34595b161" />
+<img width="761" height="718" alt="7주차-4" src="https://github.com/user-attachments/assets/f683e569-367c-447d-9742-151820bf5047" />
+<img width="782" height="402" alt="7주차-5" src="https://github.com/user-attachments/assets/121ebda5-1a09-444d-a7a0-e8bbaefe99db" />
+<img width="759" height="602" alt="7주차6" src="https://github.com/user-attachments/assets/2fd668e5-9840-4125-b7e4-864dbbcc9bd0" />
+<img width="735" height="617" alt="7주차7" src="https://github.com/user-attachments/assets/1ce5f04b-b67f-4c6c-8488-0c528a6ba7d7" />
+<img width="700" height="211" alt="7주차8" src="https://github.com/user-attachments/assets/314806b9-cfa1-435a-b664-08a747645c28" />
 
 
